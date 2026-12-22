@@ -24,8 +24,8 @@ export function Countdown({ labels }: { labels: { days: string; hrs: string; min
     <div role="timer" aria-live="off" aria-label={t ? `${labels.countdownLabel}: ${t.d} ${labels.days}` : labels.countdownLabel} className="flex items-baseline gap-2.5 tabular-nums sm:gap-3.5">
       {parts.map(([v, l], i) => (
         <span key={l} className={`inline-flex items-baseline gap-1 ${i === 3 ? "hidden sm:inline-flex" : ""}`}>
-          <span className="min-w-[1.4ch] text-right font-bold text-white">{v}</span>
-          <span className="text-[10px] font-medium uppercase tracking-[0.1em] text-white">{l}</span>
+          <span className="min-w-[1.4ch] text-right font-bold text-uda-green-deep">{v}</span>
+          <span className="text-[10px] font-medium uppercase tracking-[0.1em] text-uda-green-deep">{l}</span>
         </span>
       ))}
     </div>

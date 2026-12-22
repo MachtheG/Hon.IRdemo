@@ -13,7 +13,7 @@ const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["600"], vari
 // fallback instead of waiting on the font (keeps hero text LCP fast on 4G).
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "optional" });
 
-export const viewport: Viewport = { themeColor: "#0B4F2E", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#FFC20E", width: "device-width", initialScale: 1 };
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));

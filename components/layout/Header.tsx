@@ -28,7 +28,7 @@ export function Header({ locale, t }: { locale: string; t: Dict }) {
       )}
       <header className="sticky top-0 z-50">
         {/* Utility bar */}
-        <div className="bg-uda-green text-white">
+        <div className="bg-uda-yellow text-uda-green-deep">
           <div className="container-site flex h-10 items-center justify-between gap-3 text-[12px]" aria-label={t.utility.election} role="group">
             <p className="hidden font-semibold uppercase tracking-[0.12em] md:block">{t.utility.election}</p>
             <Countdown labels={t.utility} />

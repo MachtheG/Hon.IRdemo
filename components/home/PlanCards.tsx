@@ -23,8 +23,8 @@ export function PlanCards({ locale, t }: { locale: string; t: Dict }) {
           <ol className="grid gap-4 sm:grid-cols-2">
             {plan.map((p, i) => (
               <li key={p.id} className={`reveal reveal-d${i % 3} ${i === 4 ? "sm:col-span-2" : ""}`}>
-                <Link prefetch={false} href={`/${locale}/plan#${p.id}`} className="group relative flex h-full flex-col rounded-[4px] border border-rule bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-uda-green/40 hover:shadow-[var(--shadow-long)]">
-                  <Corners size={12} inset={6} color="#0B7A3B" weight={1.5} />
+                <Link prefetch={false} href={`/${locale}/plan#${p.id}`} className="group relative flex h-full flex-col rounded-[4px] border border-rule border-t-4 border-t-uda-yellow bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-uda-green/40 hover:shadow-[var(--shadow-long)]">
+                  <Corners size={14} inset={6} color="#FFC20E" weight={2} />
                   <span className="flex items-start justify-between">
                     <span className="font-display text-5xl font-semibold leading-none text-uda-green-deep">
                       {p.n}

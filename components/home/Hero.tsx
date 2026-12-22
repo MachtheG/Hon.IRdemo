@@ -12,7 +12,7 @@ import { Corners } from "@/components/ui/Corners";
 export function Hero({ locale, t }: { locale: string; t: Dict }) {
   const r = resolveSlot("hero");
   return (
-    <section aria-labelledby="hero-title" className="relative isolate grid bg-uda-green-deep lg:min-h-[88svh] lg:grid-cols-[1.05fr_1fr]">
+    <section aria-labelledby="hero-title" className="relative isolate grid bg-uda-yellow lg:min-h-[88svh] lg:grid-cols-[1.05fr_1fr]">
       {/* Photo */}
       <div className="relative h-[52svh] min-h-[20rem] overflow-hidden md:h-[60svh] lg:h-auto">
         {r.kind === "photo" ? (
@@ -37,33 +37,33 @@ export function Hero({ locale, t }: { locale: string; t: Dict }) {
       </div>
 
       {/* Panel */}
-      <div className="relative flex items-center overflow-hidden text-white">
-        <Corners size={22} inset={14} />
-        <Emblem size={520} tone="light" className="pointer-events-none absolute -bottom-40 -right-40 opacity-[0.06]" />
+      <div className="relative flex items-center overflow-hidden text-uda-green-deep">
+        <Corners size={22} inset={14} color="#0B4F2E" />
+        <Emblem size={520} className="pointer-events-none absolute -bottom-40 -right-40 opacity-[0.1]" />
         <div className="relative w-full px-4 py-12 md:px-10 lg:px-14 lg:py-20 xl:px-20">
           <div className="rise flex items-center gap-4">
-            <Emblem size={64} tone="light" title="Chanzo emblem" />
+            <span className="inline-flex rounded-full bg-white p-1"><Emblem size={60} title="Chanzo emblem" /></span>
             <div>
-              <h1 id="hero-title" className="font-display text-[1.9rem] font-semibold uppercase leading-none tracking-[0.14em] !text-white md:text-[2.2rem]">
+              <h1 id="hero-title" className="font-display text-[1.9rem] font-semibold uppercase leading-none tracking-[0.14em] md:text-[2.2rem]">
                 {candidate.first} {candidate.last}
               </h1>
-              <p className="mt-2 text-[12px] font-semibold uppercase tracking-[0.18em] text-uda-yellow">{t.hero.kicker}</p>
+              <p className="mt-2 text-[12px] font-semibold uppercase tracking-[0.18em] text-uda-green-deep">{t.hero.kicker}</p>
             </div>
           </div>
 
           <p lang="sw" className="mt-10 font-display text-[2.6rem] font-semibold leading-[1] tracking-[-0.01em] sm:text-[3.6rem] lg:text-[3.5rem] xl:text-[4.2rem]">
-            <span className="block whitespace-nowrap text-white">{slogans.main.line1}</span>
-            <span className="block whitespace-nowrap text-uda-yellow">{slogans.main.line2}</span>
+            <span className="block whitespace-nowrap text-uda-green-deep">{slogans.main.line1}</span>
+            <span className="mt-2 inline-block whitespace-nowrap bg-white px-3 pb-1 text-uda-green-deep">{slogans.main.line2}</span>
           </p>
-          <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/90">
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink">
             “{slogans.main.gloss}” {slogans.story}
           </p>
 
           <div className="rise rise-d2 mt-9 flex flex-col gap-3 sm:flex-row">
-            <Link prefetch={false} href={`/${locale}/get-involved#pledge`} className="btn btn-yellow px-7 text-base">{t.hero.pledge}</Link>
-            <Link prefetch={false} href={`/${locale}/record`} className="btn btn-outline-light px-7 text-base">{t.hero.record}</Link>
+            <Link prefetch={false} href={`/${locale}/get-involved#pledge`} className="btn btn-forest px-7 text-base">{t.hero.pledge}</Link>
+            <Link prefetch={false} href={`/${locale}/record`} className="btn btn-outline bg-white px-7 text-base">{t.hero.record}</Link>
           </div>
-          <p className="mt-8 text-[13px] font-semibold tracking-[0.08em] text-white/80">
+          <p className="mt-8 text-[13px] font-semibold tracking-[0.08em] text-uda-green-deep">
             {slogans.hashtags.join("  ·  ")}
           </p>
         </div>

@@ -63,7 +63,7 @@ export function PledgeForm({ t, locale, initialWard = "", demo, dark = false }: 
   if (status === "done") {
     return (
       <div role="status" className={`rounded-[4px] p-8 text-center ${dark ? "bg-white/10" : "bg-alt"}`}>
-        <p className="font-display text-3xl text-uda-yellow">✓</p>
+        <p className={`font-display text-3xl ${dark ? "text-uda-yellow" : "text-uda-green-deep"}`}>✓</p>
         <p className={`mt-3 font-display text-2xl ${dark ? "text-white" : "text-uda-green-deep"}`}>{p.thanks}</p>
         {count !== null && <PledgeCount count={count} label={p.count} demoLabel={demo ? p.demoCount : null} dark={dark} />}
       </div>

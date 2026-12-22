@@ -37,16 +37,16 @@ export default async function OG() {
           )}
           <div style={{ position: "absolute", top: 18, left: 18, right: 18, bottom: 18, border: "1.5px solid #FFC20E", display: "flex" }} />
         </div>
-        <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", padding: "0 64px", color: "#fff" }}>
-          <div style={{ display: "flex", alignItems: "center", fontSize: 20, letterSpacing: 3, color: "#FFC20E", textTransform: "uppercase" }}>
-            <div style={{ width: 44, height: 3, background: "#FFC20E", marginRight: 16 }} />
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", padding: "0 64px", color: "#0B4F2E", background: "#FFC20E" }}>
+          <div style={{ display: "flex", alignItems: "center", fontSize: 20, letterSpacing: 3, color: "#0B4F2E", textTransform: "uppercase" }}>
+            <div style={{ width: 44, height: 3, background: "#0B4F2E", marginRight: 16 }} />
             {"Governor · Bomet 2027"}
           </div>
           <div style={{ fontFamily: "Cormorant", fontSize: 54, lineHeight: 1, marginTop: 22, letterSpacing: 8 }}>{`${candidate.first.toUpperCase()} ${candidate.last.toUpperCase()}`}</div>
-          <div style={{ fontFamily: "Cormorant", fontSize: 80, lineHeight: 1, marginTop: 30, color: "#fff" }}>{slogans.main.line1}</div>
-          <div style={{ fontFamily: "Cormorant", fontSize: 80, lineHeight: 1, color: "#FFC20E" }}>{slogans.main.line2}</div>
-          <div style={{ fontSize: 24, marginTop: 22, color: "rgba(255,255,255,.85)" }}>{`“${slogans.main.gloss}”`}</div>
-          <div style={{ display: "flex", marginTop: 36, alignSelf: "flex-start", background: "#FFC20E", color: "#0B4F2E", fontSize: 22, padding: "10px 20px", borderRadius: 4 }}>
+          <div style={{ fontFamily: "Cormorant", fontSize: 80, lineHeight: 1, marginTop: 30, color: "#0B4F2E" }}>{slogans.main.line1}</div>
+          <div style={{ fontFamily: "Cormorant", fontSize: 80, lineHeight: 1, color: "#0B4F2E", background: "#fff", padding: "0 14px 6px", marginTop: 8, alignSelf: "flex-start" }}>{slogans.main.line2}</div>
+          <div style={{ fontSize: 24, marginTop: 22, color: "#10241A" }}>{`“${slogans.main.gloss}”`}</div>
+          <div style={{ display: "flex", marginTop: 36, alignSelf: "flex-start", background: "#0B4F2E", color: "#fff", fontSize: 22, padding: "10px 20px", borderRadius: 4 }}>
             {`${candidate.party} · Pledge your vote`}
           </div>
         </div>

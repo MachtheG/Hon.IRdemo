@@ -14,11 +14,11 @@
   --color-uda-yellow-soft: #fff4cc;
   --color-ink: #10241a;
   --color-muted: #4b5b52;
-  --color-rule: #e6dfcf; /* warm rule on Maziwa */
-  --color-alt: #ffffff; /* cards / alternate sections on Maziwa */
+  --color-rule: #ece5cf; /* warm rule on Maziwa */
+  --color-alt: #fff6d6; /* cards / alternate sections on Maziwa */
   --color-river: #3fa9d6; /* Nyangores — accent only, never text (2.48:1) */
   --color-soil: #a4472b; /* Red Soil — labels, rarely (5.55:1 on Maziwa) */
-  --color-paper: #fbf6ec; /* Maziwa — page background */
+  --color-paper: #ffffff; /* Maziwa — page background */
 
   --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -84,8 +84,10 @@
   .btn:active { transform: translateY(1px); }
   .btn-yellow { background: var(--color-uda-yellow); color: var(--color-uda-green-deep); }
   .btn-yellow:hover { background: #ffcf3f; }
-  .btn-outline { border: 1.5px solid var(--color-uda-green); color: var(--color-uda-green); background: transparent; }
-  .btn-outline:hover { background: var(--color-uda-green); color: #fff; }
+  .btn-outline { border: 1.5px solid var(--color-uda-green-deep); color: var(--color-uda-green-deep); background: transparent; }
+  .btn-outline:hover { background: var(--color-uda-yellow); color: var(--color-uda-green-deep); }
+  .btn-forest { background: var(--color-uda-green-deep); color: #fff; }
+  .btn-forest:hover { background: #083d23; }
   .btn-outline-light { border: 1.5px solid rgb(255 255 255 / .8); color: #fff; }
   .btn-outline-light:hover { background: #fff; color: var(--color-uda-green-deep); }
   .btn-sm { min-height: 40px; padding: 0.5rem 1rem; font-size: 0.875rem; }
@@ -101,8 +103,8 @@
   .caption { font-size: 13px; color: var(--color-muted); margin-top: .6rem; line-height: 1.4; }
 
   .pill { display: inline-flex; align-items: center; min-height: 36px; padding: 0.35rem 0.9rem; border-radius: 999px; border: 1px solid var(--color-rule); font-size: 0.85rem; font-weight: 500; color: var(--color-ink); background: #fff; transition: all .2s; }
-  .pill[aria-pressed="true"] { background: var(--color-uda-green-deep); color: #fff; border-color: var(--color-uda-green-deep); }
-  .pill:hover { border-color: var(--color-uda-green); }
+  .pill[aria-pressed="true"] { background: var(--color-uda-yellow); color: var(--color-uda-green-deep); border-color: var(--color-uda-yellow); font-weight: 600; }
+  .pill:hover { border-color: var(--color-uda-yellow); }
 
   .tag { display: inline-flex; align-items: center; gap: .3rem; padding: .15rem .5rem; border-radius: 2px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
   .tag-draft { background: var(--color-uda-yellow-soft); color: var(--color-uda-green-deep); border: 1px solid #f0d77a; }

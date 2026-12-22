@@ -13,14 +13,14 @@ export function LangSwitch({ current }: { current: string }) {
     <nav aria-label="Language" className="flex items-center gap-1 text-xs font-semibold">
       {locales.map((l, i) => (
         <span key={l} className="flex items-center gap-1">
-          {i > 0 && <span aria-hidden className="text-white/60">/</span>}
+          {i > 0 && <span aria-hidden className="text-uda-green-deep/60">/</span>}
           <Link prefetch={false}
             href={`/${l}${rest}`}
             hrefLang={l}
             lang={l}
             aria-current={l === current ? "true" : undefined}
             aria-label={full[l]}
-            className={`rounded px-1.5 py-1 text-white ${l === current ? "bg-uda-green-deep" : "underline-offset-2 hover:underline"}`}
+            className={`rounded px-1.5 py-1 ${l === current ? "bg-uda-green-deep text-white" : "text-uda-green-deep underline-offset-2 hover:underline"}`}
           >
             {short[l]}
           </Link>

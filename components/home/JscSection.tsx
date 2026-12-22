@@ -65,7 +65,7 @@ export function JscSection({ locale, t, id = "jsc", headingLevel = 2 }: { locale
 
         {/* Milestones */}
         <div className="relative mt-16 rounded-[4px] border border-rule bg-alt p-6 md:p-10">
-          <Corners color="#0B7A3B" weight={1.5} />
+          <Corners color="#FFC20E" />
           <p className="max-w-3xl text-[15px] text-muted">{serving ? t.jsc.milestonesNote : t.jsc.milestonesNoteFormer}</p>
           <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
             {jscStats.map((s, i) => (
