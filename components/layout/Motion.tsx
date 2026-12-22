@@ -44,8 +44,8 @@ export function LiteToggle({ label, onLabel }: { label: string; onLabel: string 
     } catch {}
   };
   return (
-    <button type="button" onClick={toggle} aria-pressed={on} className="inline-flex min-h-[40px] items-center gap-2.5 text-sm text-white/85 hover:text-white">
-      <span aria-hidden className={`relative h-5 w-9 rounded-full transition-colors ${on ? "bg-uda-yellow" : "bg-white/25"}`}>
+    <button type="button" onClick={toggle} aria-pressed={on} className="inline-flex min-h-[40px] items-center gap-2.5 text-sm text-ink hover:text-uda-green-deep">
+      <span aria-hidden className={`relative h-5 w-9 rounded-full transition-colors ${on ? "bg-uda-green-deep" : "bg-uda-green-deep/25"}`}>
         <span className={`absolute left-0.5 top-0.5 h-4 w-4 rounded-full bg-white shadow transition-transform ${on ? "translate-x-4" : "translate-x-0"}`} />
       </span>
       {on ? onLabel : label}
