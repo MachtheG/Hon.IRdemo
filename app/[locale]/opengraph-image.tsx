@@ -25,14 +25,14 @@ export default async function OG() {
 
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", background: "#06401F", fontFamily: "Inter" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", background: "#0B4F2E", fontFamily: "Inter" }}>
         <div style={{ width: 470, height: "100%", display: "flex", position: "relative", background: "#0B7A3B" }}>
           {portrait ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={portrait} alt="" width={470} height={630} style={{ width: 470, height: 630, objectFit: "cover", objectPosition: `${fx}% ${fy}%` }} />
           ) : (
             <div style={{ display: "flex", width: "100%", height: "100%", alignItems: "center", justifyContent: "center" }}>
-              <div style={{ width: 260, height: 260, borderRadius: 260, border: "4px solid #FFC20E", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Playfair", fontSize: 110, color: "#FFC20E" }}>IR</div>
+              <div style={{ width: 260, height: 260, borderRadius: 260, border: "4px solid #FFC20E", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Cormorant", fontSize: 110, color: "#FFC20E" }}>IR</div>
             </div>
           )}
           <div style={{ position: "absolute", top: 18, left: 18, right: 18, bottom: 18, border: "1.5px solid #FFC20E", display: "flex" }} />
@@ -40,13 +40,13 @@ export default async function OG() {
         <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", padding: "0 64px", color: "#fff" }}>
           <div style={{ display: "flex", alignItems: "center", fontSize: 20, letterSpacing: 3, color: "#FFC20E", textTransform: "uppercase" }}>
             <div style={{ width: 44, height: 3, background: "#FFC20E", marginRight: 16 }} />
-            {"Bomet's founding Governor"}
+            {"Gavana · Bomet 2027"}
           </div>
-          <div style={{ fontFamily: "Playfair", fontSize: 96, lineHeight: 1, marginTop: 22 }}>{candidate.first}</div>
-          <div style={{ fontFamily: "Playfair", fontSize: 96, lineHeight: 1 }}>{candidate.last}</div>
-          <div style={{ fontSize: 32, marginTop: 28, color: "#fff" }}>Governor · Bomet 2027</div>
-          <div style={{ fontFamily: "Playfair", fontSize: 26, marginTop: 18, color: "rgba(255,255,255,.85)" }}>{`“${slogans.main.en}”`}</div>
-          <div style={{ display: "flex", marginTop: 36, alignSelf: "flex-start", background: "#FFC20E", color: "#06401F", fontSize: 22, padding: "10px 20px", borderRadius: 4 }}>
+          <div style={{ fontFamily: "Cormorant", fontSize: 54, lineHeight: 1, marginTop: 22, letterSpacing: 8 }}>{`${candidate.first.toUpperCase()} ${candidate.last.toUpperCase()}`}</div>
+          <div style={{ fontFamily: "Cormorant", fontSize: 80, lineHeight: 1, marginTop: 30, color: "#fff" }}>{slogans.main.line1}</div>
+          <div style={{ fontFamily: "Cormorant", fontSize: 80, lineHeight: 1, color: "#FFC20E" }}>{slogans.main.line2}</div>
+          <div style={{ fontSize: 24, marginTop: 22, color: "rgba(255,255,255,.85)" }}>{`“${slogans.main.gloss}”`}</div>
+          <div style={{ display: "flex", marginTop: 36, alignSelf: "flex-start", background: "#FFC20E", color: "#0B4F2E", fontSize: 22, padding: "10px 20px", borderRadius: 4 }}>
             {`${candidate.party} · Pledge your vote`}
           </div>
         </div>
@@ -55,7 +55,7 @@ export default async function OG() {
     {
       ...size,
       fonts: [
-        { name: "Playfair", data: font("PlayfairDisplay-SemiBold.ttf"), weight: 600, style: "normal" },
+        { name: "Cormorant", data: font("CormorantGaramond-SemiBold.ttf"), weight: 600, style: "normal" },
         { name: "Inter", data: font("Inter-SemiBold.ttf"), weight: 600, style: "normal" },
       ],
     },

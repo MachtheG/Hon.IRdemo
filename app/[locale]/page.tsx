@@ -3,6 +3,7 @@ import { testimonials } from "@/data/testimonials";
 import { getDict } from "@/lib/i18n";
 import { Hero } from "@/components/home/Hero";
 import { TrustStrip } from "@/components/home/TrustStrip";
+import { Chanzo } from "@/components/home/Chanzo";
 import { StorySplit } from "@/components/home/StorySplit";
 import { Ledger } from "@/components/home/Ledger";
 import { Devolution } from "@/components/home/Devolution";
@@ -22,6 +23,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <Hero locale={locale} t={t} />
       <TrustStrip locale={locale} title={t.trust.title} />
+      <div className="cv-auto"><Chanzo draftLabel={t.plan.draft} /></div>
       {/* Everything below the fold renders lazily (content-visibility: auto). */}
       <div className="cv-auto"><StorySplit locale={locale} t={t} /></div>
       <div className="cv-auto"><Ledger locale={locale} t={t} /></div>

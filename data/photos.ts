@@ -22,13 +22,13 @@ const commons = (file: string) => `https://commons.wikimedia.org/wiki/File:${fil
 export const himPhotos: Photo[] = [
   // Supplied by the campaign (photos/him/). Small sources (≤678px) — request originals; see PHOTO_SHOTLIST.md.
   // Place/year unknown: captions are generic and tagged demo until the campaign confirms them.
-  { id: "ir-4", kind: "him", src: "/images/him/ir-4.jpg", focalX: 37, focalY: 40, alt: "Isaac Ruto waving to a large crowd of supporters at an outdoor rally", caption: "Isaac Ruto greets supporters at a rally", credit: "Isaac Ruto 2027 campaign", demo: true },
-  { id: "ir-1", kind: "him", src: "/images/him/ir-1.jpg", focalX: 50, focalY: 38, alt: "Portrait of Isaac Ruto in a navy suit and blue tie", caption: "Isaac Ruto, official portrait", credit: "Isaac Ruto 2027 campaign", demo: true },
-  { id: "ir-3", kind: "him", src: "/images/him/ir-3.jpg", focalX: 58, focalY: 40, alt: "Isaac Ruto smiling, wearing a beige jacket and checked shirt", caption: "Isaac Ruto", credit: "Isaac Ruto 2027 campaign", demo: true },
-  { id: "ir-2", kind: "him", src: "/images/him/ir-2.jpg", focalX: 50, focalY: 42, alt: "Isaac Ruto smiling at a microphone during a formal hearing", caption: "Isaac Ruto at a formal hearing", credit: "Isaac Ruto 2027 campaign", demo: true },
-  { id: "ir-7", kind: "him", src: "/images/him/ir-7.jpg", focalX: 50, focalY: 25, alt: "Isaac Ruto speaking at a microphone in a dark suit", caption: "Isaac Ruto addresses an event", credit: "Isaac Ruto 2027 campaign", demo: true },
-  { id: "ir-5", kind: "him", src: "/images/him/ir-5.jpg", focalX: 35, focalY: 30, alt: "Campaign poster: Hon. Isaac Ruto for Governor, Bomet County 2027", caption: "Campaign poster, Bomet 2027", credit: "Isaac Ruto 2027 campaign", demo: true },
-  { id: "ir-6", kind: "him", src: "/images/him/ir-6.jpg", focalX: 70, focalY: 40, alt: "Isaac Ruto in conversation with another official outdoors", caption: "Isaac Ruto in conversation", credit: "Isaac Ruto 2027 campaign", demo: true },
+  { id: "ir-4", kind: "him", src: "/images/him/ir-4.jpg", focalX: 37, focalY: 40, alt: "Isaac Rutto waving to a large crowd of supporters at an outdoor rally", caption: "Isaac Rutto greets supporters at a rally", credit: "Isaac Rutto 2027 campaign", demo: true },
+  { id: "ir-1", kind: "him", src: "/images/him/ir-1.jpg", focalX: 50, focalY: 38, alt: "Portrait of Isaac Rutto in a navy suit and blue tie", caption: "Isaac Rutto, official portrait", credit: "Isaac Rutto 2027 campaign", demo: true },
+  { id: "ir-3", kind: "him", src: "/images/him/ir-3.jpg", focalX: 58, focalY: 40, alt: "Isaac Rutto smiling, wearing a beige jacket and checked shirt", caption: "Isaac Rutto", credit: "Isaac Rutto 2027 campaign", demo: true },
+  { id: "ir-2", kind: "him", src: "/images/him/ir-2.jpg", focalX: 50, focalY: 42, alt: "Isaac Rutto smiling at a microphone during a formal hearing", caption: "Isaac Rutto at a formal hearing", credit: "Isaac Rutto 2027 campaign", demo: true },
+  { id: "ir-7", kind: "him", src: "/images/him/ir-7.jpg", focalX: 50, focalY: 25, alt: "Isaac Rutto speaking at a microphone in a dark suit", caption: "Isaac Rutto addresses an event", credit: "Isaac Rutto 2027 campaign", demo: true },
+  { id: "ir-5", kind: "him", src: "/images/him/ir-5.jpg", focalX: 35, focalY: 30, alt: "Campaign poster: Hon. Isaac Rutto for Governor, Bomet County 2027", caption: "Campaign poster, Bomet 2027", credit: "Isaac Rutto 2027 campaign", demo: true },
+  { id: "ir-6", kind: "him", src: "/images/him/ir-6.jpg", focalX: 70, focalY: 40, alt: "Isaac Rutto in conversation with another official outdoors", caption: "Isaac Rutto in conversation", credit: "Isaac Rutto 2027 campaign", demo: true },
 ];
 
 export const stockPhotos: Photo[] = [
@@ -195,7 +195,7 @@ export const slots: Slot[] = [
   s("devolution", "/", "him", "ir-7", "Him addressing governors / Pesa Mashinani event", "4:5 portrait or 3:2; dark-band friendly."),
   s("jsc-portrait", "/ and /record#jsc", "him", "ir-2", "Him at the Dagoretti Law Courts opening (quote photo)", "4:5 portrait. Legal sign-off required."),
   s("plan-portrait", "/", "him", "ir-4", "Him listening to farmers in a ward meeting", "3:2 landscape, grassroots feel."),
-  s("pledge-portrait", "/ and /get-involved", "him", "ir-5", "Him greeting voters (smiling, approachable)", "4:5 portrait."),
+  s("pledge-portrait", "/ and /get-involved", "him", "ir-7", "Him greeting voters (smiling, approachable)", "4:5 portrait."),
   s("pledge-bg", "/", "scene", "tea-bomet", "Background scene for the pledge band", "Wide landscape, Bomet tea country.", "plain"),
   // Story
   s("story-hero", "/story", "him", "ir-1", "Portrait for the story opener", "4:5 portrait, reflective.", "feature", 2400),
@@ -224,7 +224,7 @@ const galleryStock = [
   "tea-bomet", "dairy-bomet", "tea-sotik", "kericho-tea-03", "bomet-rainbow", "kericho-tea-09", "market",
   "kericho-landscape", "tea-small-scale", "water-tank", "kericho-tea-21", "tea-farm-kenya", "rural-road", "kericho-tea-06",
 ];
-const galleryFill = ["ir-4", "ir-1", "ir-3", "ir-2", "ir-7", "ir-5", "ir-6", "kericho-tea-06", "water-tank", "kericho-tea-21"];
+const galleryFill = ["ir-4", "ir-1", "ir-3", "ir-2", "ir-7", "ir-1", "ir-6", "kericho-tea-06", "water-tank", "kericho-tea-21"];
 const galleryHim = [
   "Him with tea farmers at a buying centre", "Him at a ward public participation forum", "Him at Bomet Green Stadium",
   "Him opening a milk cooling plant", "Him at an ECDE centre", "Him with the Council of Governors",

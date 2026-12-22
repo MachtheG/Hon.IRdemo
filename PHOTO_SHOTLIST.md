@@ -1,6 +1,6 @@
 # PHOTO_SHOTLIST
 
-Generated 2026-11-25 by `scripts/reports.mjs`. This is the list of official photos the campaign must supply before launch.
+Generated 2026-12-22 by `scripts/reports.mjs`. This is the list of official photos the campaign must supply before launch.
 
 **55 slots** — his photos: 22 · stock stand-ins: 33 · placeholders: 0
 
@@ -25,7 +25,7 @@ No photos of him have been supplied yet (`./photos/him/` is empty), so every slo
 | `devolution` | / | Him addressing governors / Pesa Mashinani event | His photo — ir-7 | 519×591 ⚠ below 1600px | ≥1600px | 4:5 portrait or 3:2; dark-band friendly. |
 | `jsc-portrait` | / and /record#jsc | Him at the Dagoretti Law Courts opening (quote photo) | His photo — ir-2 | 678×452 ⚠ below 1600px | ≥1600px | 4:5 portrait. Legal sign-off required. |
 | `plan-portrait` | / | Him listening to farmers in a ward meeting | His photo — ir-4 | 678×452 ⚠ below 1600px | ≥1600px | 3:2 landscape, grassroots feel. |
-| `pledge-portrait` | / and /get-involved | Him greeting voters (smiling, approachable) | His photo — ir-5 | 451×678 ⚠ below 1600px | ≥1600px | 4:5 portrait. |
+| `pledge-portrait` | / and /get-involved | Him greeting voters (smiling, approachable) | His photo — ir-7 | 519×591 ⚠ below 1600px | ≥1600px | 4:5 portrait. |
 | `pledge-bg` | / | Background scene for the pledge band | Stock (stand-in) — tea-bomet | 2400×1080 ⚠ short edge < 1600px | ≥1600px | Wide landscape, Bomet tea country. |
 | `story-hero` | /story | Portrait for the story opener | His photo — ir-1 | 421×426 ⚠ below 2400px | ≥2400px | 4:5 portrait, reflective. |
 | `story-tumoi` | /story | Home ground: Sigor / Chepalungu landscape | Stock (stand-in) — bomet-rainbow | 2400×1800 | ≥1600px | Wide landscape of Chepalungu. |
@@ -55,7 +55,7 @@ No photos of him have been supplied yet (`./photos/him/` is empty), so every slo
 | `gallery-10` | /gallery | Bomet / South Rift scene | Stock (stand-in) — kericho-tea-09 | 2400×1800 | ≥1600px | Landscape. |
 | `gallery-11` | /gallery | Him at an ECDE centre | His photo — ir-7 | 519×591 ⚠ below 1600px | ≥1600px | Any ratio; candid field photo with place and year. |
 | `gallery-12` | /gallery | Bomet / South Rift scene | Stock (stand-in) — market | 2400×1600 | ≥1600px | Landscape. |
-| `gallery-13` | /gallery | Him with the Council of Governors | His photo — ir-5 | 451×678 ⚠ below 1600px | ≥1600px | Any ratio; candid field photo with place and year. |
+| `gallery-13` | /gallery | Him with the Council of Governors | His photo — ir-1 | 421×426 ⚠ below 1600px | ≥1600px | Any ratio; candid field photo with place and year. |
 | `gallery-14` | /gallery | Bomet / South Rift scene | Stock (stand-in) — kericho-landscape | 2400×1594 ⚠ short edge < 1600px | ≥1600px | Landscape. |
 | `gallery-15` | /gallery | Bomet / South Rift scene | Stock (stand-in) — tea-small-scale | 2400×1800 | ≥1600px | Landscape. |
 | `gallery-16` | /gallery | Him at the JSC | His photo — ir-6 | 318×159 ⚠ below 1600px | ≥1600px | Any ratio; candid field photo with place and year. |

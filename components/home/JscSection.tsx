@@ -55,7 +55,7 @@ export function JscSection({ locale, t, id = "jsc", headingLevel = 2 }: { locale
                 This launch is addressing an urgent need by easing the case backlog and reducing the distance community members need to travel to access justice.
               </blockquote>
               <figcaption className="mt-4 text-sm text-muted">
-                Isaac Ruto, at the opening of the Dagoretti Law Courts.{" "}
+                Isaac Rutto, at the opening of the Dagoretti Law Courts.{" "}
                 <SourceLink factId={quote.id} locale={locale} className="text-uda-green" />
               </figcaption>
             </figure>

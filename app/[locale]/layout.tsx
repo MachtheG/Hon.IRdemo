@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Cormorant_Garamond, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { DEMO_MODE, candidate, slogans, SITE_URL } from "@/config/site";
 import { getDict, htmlLang, isLocale, locales, type Locale } from "@/lib/i18n";
@@ -8,12 +8,12 @@ import { Footer } from "@/components/layout/Footer";
 import { RevealObserver, motionBootScript } from "@/components/layout/Motion";
 import "../globals.css";
 
-const playfair = Playfair_Display({ subsets: ["latin"], weight: ["600"], style: ["normal"], variable: "--font-playfair", display: "swap" });
+const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["600"], variable: "--font-cormorant", display: "swap" });
 // Body text: "optional" so slow connections paint immediately with the metric-matched
 // fallback instead of waiting on the font (keeps hero text LCP fast on 4G).
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "optional" });
 
-export const viewport: Viewport = { themeColor: "#0B7A3B", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#0B4F2E", width: "device-width", initialScale: 1 };
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -39,7 +39,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   if (!isLocale(locale)) notFound();
   const t = getDict(locale);
   return (
-    <html lang={htmlLang(locale as Locale)} className={`${playfair.variable} ${inter.variable}`}>
+    <html lang={htmlLang(locale as Locale)} className={`${cormorant.variable} ${inter.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: motionBootScript }} />
       </head>

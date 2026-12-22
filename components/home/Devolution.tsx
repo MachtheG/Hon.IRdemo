@@ -28,7 +28,7 @@ export function Devolution({ locale, t }: { locale: string; t: Dict }) {
           {/* CONFIRM quote — pull quote to be supplied and sourced by the campaign */}
           <blockquote className="mt-10 rounded-[4px] border border-dashed border-white/30 p-6">
             <p className="font-display text-xl leading-snug text-white/75">“{t.devolution.quotePending}”</p>
-            <footer className="mt-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-uda-yellow">Isaac Ruto · quote pending</footer>
+            <footer className="mt-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-uda-yellow">Isaac Rutto · quote pending</footer>
           </blockquote>
         </div>
         <div className="reveal reveal-d1">

@@ -1,6 +1,6 @@
 # TODO_VERIFY
 
-Generated 2026-11-25 by `scripts/reports.mjs` (runs on every build). Do not edit by hand.
+Generated 2026-12-22 by `scripts/reports.mjs` (runs on every build). Do not edit by hand.
 
 Everything below must be confirmed, sourced, replaced or removed before launch.
 With `DEMO_MODE = false`, the build **fails** while any `demo: true` or `sourceUrl: null` item remains.
@@ -20,10 +20,10 @@ With `DEMO_MODE = false`, the build **fails** while any `demo: true` or `sourceU
 
 | Where | Line |
 |---|---|
-| [config/site.ts:67](config/site.ts#L67) | /** Campaign contact — CONFIRM with the campaign before launch. */ |
-| [config/site.ts:69](config/site.ts#L69) | email: null as string \| null, // CONFIRM data-controller contact email |
-| [config/site.ts:70](config/site.ts#L70) | phone: null as string \| null, // CONFIRM |
-| [config/site.ts:71](config/site.ts#L71) | postal: null as string \| null, // CONFIRM |
+| [config/site.ts:71](config/site.ts#L71) | /** Campaign contact — CONFIRM with the campaign before launch. */ |
+| [config/site.ts:73](config/site.ts#L73) | email: null as string \| null, // CONFIRM data-controller contact email |
+| [config/site.ts:74](config/site.ts#L74) | phone: null as string \| null, // CONFIRM |
+| [config/site.ts:75](config/site.ts#L75) | postal: null as string \| null, // CONFIRM |
 | [data/photos.ts:205](data/photos.ts#L205) | s("story-family", "/story", "him", "kericho-tea-06", "Family photo (CONFIRM with campaign)", "Only with family consen… |
 | [data/record.ts:38](data/record.ts#L38) | confirm: "CONFIRM family details and photo use with the campaign", |
 | [data/record.ts:60](data/record.ts#L60) | confirm: "CONFIRM full-minister portfolio name", |
@@ -43,7 +43,7 @@ With `DEMO_MODE = false`, the build **fails** while any `demo: true` or `sourceU
 | [components/home/Devolution.tsx:28](components/home/Devolution.tsx#L28) | {/* CONFIRM quote — pull quote to be supplied and sourced by the campaign */} |
 | [dictionaries/sw.ts:3](dictionaries/sw.ts#L3) | // Swahili — draft translation. CONFIRM: native-speaker review before launch. |
 
-## DRAFT (8)
+## DRAFT (9)
 
 | Where | Line |
 |---|---|
@@ -54,20 +54,21 @@ With `DEMO_MODE = false`, the build **fails** while any `demo: true` or `sourceU
 | [data/plan.ts:48](data/plan.ts#L48) | n: "04", id: "children-youth", draft: true, // DRAFT — awaiting candidate sign-off |
 | [data/plan.ts:60](data/plan.ts#L60) | n: "05", id: "roads-markets-jobs", draft: true, // DRAFT — awaiting candidate sign-off |
 | [app/[locale]/plan/page.tsx:35](app/[locale]/plan/page.tsx#L35) | {/* DRAFT — awaiting candidate sign-off */} |
+| [components/home/Chanzo.tsx:5](components/home/Chanzo.tsx#L5) | // DRAFT — awaiting candidate sign-off: confirm the four pillars with the candidate. |
 | [components/home/PlanCards.tsx:21](components/home/PlanCards.tsx#L21) | {/* DRAFT — awaiting candidate sign-off */} |
 
 ## demo: true (33)
 
 | Where | Line |
 |---|---|
-| [config/site.ts:64](config/site.ts#L64) | demo: true, |
-| [data/photos.ts:25](data/photos.ts#L25) | { id: "ir-4", kind: "him", src: "/images/him/ir-4.jpg", focalX: 37, focalY: 40, alt: "Isaac Ruto waving to a large cr… |
-| [data/photos.ts:26](data/photos.ts#L26) | { id: "ir-1", kind: "him", src: "/images/him/ir-1.jpg", focalX: 50, focalY: 38, alt: "Portrait of Isaac Ruto in a nav… |
-| [data/photos.ts:27](data/photos.ts#L27) | { id: "ir-3", kind: "him", src: "/images/him/ir-3.jpg", focalX: 58, focalY: 40, alt: "Isaac Ruto smiling, wearing a b… |
-| [data/photos.ts:28](data/photos.ts#L28) | { id: "ir-2", kind: "him", src: "/images/him/ir-2.jpg", focalX: 50, focalY: 42, alt: "Isaac Ruto smiling at a microph… |
-| [data/photos.ts:29](data/photos.ts#L29) | { id: "ir-7", kind: "him", src: "/images/him/ir-7.jpg", focalX: 50, focalY: 25, alt: "Isaac Ruto speaking at a microp… |
+| [config/site.ts:68](config/site.ts#L68) | demo: true, |
+| [data/photos.ts:25](data/photos.ts#L25) | { id: "ir-4", kind: "him", src: "/images/him/ir-4.jpg", focalX: 37, focalY: 40, alt: "Isaac Rutto waving to a large c… |
+| [data/photos.ts:26](data/photos.ts#L26) | { id: "ir-1", kind: "him", src: "/images/him/ir-1.jpg", focalX: 50, focalY: 38, alt: "Portrait of Isaac Rutto in a na… |
+| [data/photos.ts:27](data/photos.ts#L27) | { id: "ir-3", kind: "him", src: "/images/him/ir-3.jpg", focalX: 58, focalY: 40, alt: "Isaac Rutto smiling, wearing a … |
+| [data/photos.ts:28](data/photos.ts#L28) | { id: "ir-2", kind: "him", src: "/images/him/ir-2.jpg", focalX: 50, focalY: 42, alt: "Isaac Rutto smiling at a microp… |
+| [data/photos.ts:29](data/photos.ts#L29) | { id: "ir-7", kind: "him", src: "/images/him/ir-7.jpg", focalX: 50, focalY: 25, alt: "Isaac Rutto speaking at a micro… |
 | [data/photos.ts:30](data/photos.ts#L30) | { id: "ir-5", kind: "him", src: "/images/him/ir-5.jpg", focalX: 35, focalY: 30, alt: "Campaign poster: Hon. Isaac Rut… |
-| [data/photos.ts:31](data/photos.ts#L31) | { id: "ir-6", kind: "him", src: "/images/him/ir-6.jpg", focalX: 70, focalY: 40, alt: "Isaac Ruto in conversation with… |
+| [data/photos.ts:31](data/photos.ts#L31) | { id: "ir-6", kind: "him", src: "/images/him/ir-6.jpg", focalX: 70, focalY: 40, alt: "Isaac Rutto in conversation wit… |
 | [data/photos.ts:40](data/photos.ts#L40) | license: { ...BYSA4, sourceUrl: commons("Bomet-Tea.jpg"), photographer: "Kipkorir Cheruiyot" }, demo: true, |
 | [data/photos.ts:47](data/photos.ts#L47) | license: { ...BYSA4, sourceUrl: commons("RainbowBometcounty.jpg"), photographer: "Aaron Better" }, demo: true, |
 | [data/photos.ts:54](data/photos.ts#L54) | license: { ...BYSA4, sourceUrl: commons("Dairy_Farming_in_Bomet,_Kenya.jpg"), photographer: "Korirhilla" }, demo: true, |

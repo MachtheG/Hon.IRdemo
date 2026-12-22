@@ -1,8 +1,7 @@
 @import "tailwindcss";
 
 /* ── Design tokens ─────────────────────────────────────────────────────────
-   UDA colours are PLACEHOLDERS until sampled from the official logo
-   (node scripts/sample-logo.mjs). WCAG AA checked pairs:
+   Brand kit "Chanzo" v2: Tea Leaf (UDA green), Sunrise (UDA yellow), Mau Forest, Nyangores, Red Soil, Maziwa. WCAG AA checked pairs:
      green-deep on white 11.93:1 · green on white 5.44:1 · white on green 5.44:1
      yellow on green-deep 7.37:1 · green-deep on yellow 7.37:1 · muted on white 7.20:1
      muted on alt 6.71:1 · green on alt 5.07:1 · green-deep on yellow-soft 10.83:1
@@ -10,16 +9,18 @@
    Never put yellow text on white (1.62:1) or on --uda-green (3.36:1): yellow text only on green-deep. */
 @theme {
   --color-uda-green: #0b7a3b;
-  --color-uda-green-deep: #06401f;
+  --color-uda-green-deep: #0b4f2e; /* Mau Forest — headers, ink on yellow */
   --color-uda-yellow: #ffc20e;
   --color-uda-yellow-soft: #fff4cc;
   --color-ink: #10241a;
   --color-muted: #4b5b52;
-  --color-rule: #e3e8e1;
-  --color-alt: #f4f8f3;
-  --color-paper: #ffffff;
+  --color-rule: #e6dfcf; /* warm rule on Maziwa */
+  --color-alt: #ffffff; /* cards / alternate sections on Maziwa */
+  --color-river: #3fa9d6; /* Nyangores — accent only, never text (2.48:1) */
+  --color-soil: #a4472b; /* Red Soil — labels, rarely (5.55:1 on Maziwa) */
+  --color-paper: #fbf6ec; /* Maziwa — page background */
 
-  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --radius-frame: 4px;
@@ -45,7 +46,8 @@
     font-family: var(--font-display);
     font-weight: 600;
     color: var(--color-uda-green-deep);
-    letter-spacing: -0.01em;
+    letter-spacing: -0.005em;
+    line-height: 1.02;
     text-wrap: balance;
   }
   h3 { color: var(--color-uda-green-deep); text-wrap: balance; }
@@ -65,16 +67,17 @@
 
   .kicker {
     font-family: var(--font-sans);
-    font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--color-uda-green);
+    font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--color-soil);
     display: inline-flex; align-items: center; gap: 0.75rem;
   }
   .kicker::before { content: ""; width: 2rem; height: 2px; background: var(--color-uda-yellow); flex: none; }
-  .kicker-light { color: #fff; }
+  .kicker-light { color: var(--color-uda-yellow); }
 
   .section { padding-block: 4.5rem; }
   @media (min-width: 1024px) { .section { padding-block: 6.5rem; } }
   .section-alt { background: var(--color-alt); }
+  .caps-wide { text-transform: uppercase; letter-spacing: 0.12em; }
 
   /* Buttons */
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 44px; padding: 0.7rem 1.35rem; border-radius: var(--radius-frame); font-weight: 600; font-size: 0.95rem; line-height: 1.1; transition: background-color .2s, color .2s, border-color .2s, transform .2s var(--ease-out-soft); text-decoration: none; white-space: nowrap; }

@@ -4,75 +4,69 @@ import { candidate, slogans } from "@/config/site";
 import type { Dict } from "@/lib/i18n";
 import { resolveSlot, objectPosition } from "@/lib/photos";
 import { Placeholder } from "@/components/ui/Placeholder";
+import { Emblem } from "@/components/ui/Emblem";
 
-/** Full-height hero with his photo. Nothing is ever laid over his face:
- *  - mobile: photo on top (face framed by the focal point), name below on white;
- *  - desktop: full-bleed photo, name on the side opposite his face over a soft white fade. */
+/** Brand-kit "Chanzo" hero: his photo beside a Mau Forest panel carrying the
+ *  two-tone slogan. Nothing is ever laid over his face. */
 export function Hero({ locale, t }: { locale: string; t: Dict }) {
   const r = resolveSlot("hero");
-  const faceLeft = r.kind === "photo" ? r.photo.focalX < 50 : true;
-
-  const text = (
-    <>
-      <p className={`kicker rise justify-center ${faceLeft ? "lg:justify-start" : "lg:justify-end"}`}>{t.hero.kicker}</p>
-      <h1 id="hero-title" className="mt-4 text-[3.25rem] leading-[0.98] tracking-[-0.02em] sm:text-[4.5rem] lg:text-[5.75rem]">
-        {candidate.first} <span className="whitespace-nowrap">{candidate.last}</span>
-      </h1>
-      <p className="mt-5 text-lg leading-relaxed text-ink lg:text-xl">{locale === "sw" ? slogans.hero.sw : slogans.hero.en}</p>
-      <p className="rise rise-d1 mt-2 font-display text-lg text-uda-green">
-        “{slogans.main.en}”
-        {locale === "en" && <span className="sr-only"> — {slogans.main.gloss}</span>}
-      </p>
-      <div className={`rise rise-d3 mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center ${faceLeft ? "lg:justify-start" : "lg:justify-end"}`}>
-        <Link prefetch={false} href={`/${locale}/get-involved#pledge`} className="btn btn-yellow w-full px-7 text-base sm:w-auto">{t.hero.pledge}</Link>
-        <Link prefetch={false} href={`/${locale}/record`} className="btn btn-outline w-full bg-white/80 px-7 text-base sm:w-auto">{t.hero.record}</Link>
-      </div>
-    </>
-  );
-
-  if (r.kind === "placeholder") {
-    return (
-      <section aria-labelledby="hero-title" className="relative isolate flex min-h-[92svh] flex-col justify-end overflow-hidden bg-alt">
-        <div className="flex flex-1 items-end justify-center px-4 pt-8 lg:pt-10">
-          <div className="frame frame-feature relative aspect-[4/5] h-[42svh] max-h-[30rem] min-h-[15rem]">
-            <Placeholder describe={r.slot.describe} slotKey={r.slot.key} />
-          </div>
-        </div>
-        <div className="container-site pb-12 pt-8 text-center lg:pb-16">{text}</div>
-      </section>
-    );
-  }
-
-  const p = r.photo;
   return (
-    <section aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-white lg:flex lg:min-h-[92svh] lg:items-center">
-      {/* Photo: a block on mobile, full-bleed background on desktop */}
-      <div className="relative h-[58svh] min-h-[22rem] md:h-[62svh] lg:absolute lg:inset-0 lg:-z-10 lg:h-auto">
-        <div className="kenburns absolute inset-0" style={{ transformOrigin: objectPosition(p) }}>
-          <Image
-            src={p.src}
-            alt={p.alt}
-            fill
-            priority
-            fetchPriority="high"
-            sizes="100vw"
-            quality={85}
-            placeholder="blur"
-            blurDataURL={p.blur}
-            className="object-cover"
-            style={{ objectPosition: objectPosition(p) }}
-          />
-        </div>
-        {/* Mobile: soft fade into the white text area. Desktop: fade from the text side only. */}
-        <div aria-hidden className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white to-transparent lg:hidden" />
-        <div
-          aria-hidden
-          className={`absolute inset-0 hidden lg:block ${faceLeft ? "bg-gradient-to-l" : "bg-gradient-to-r"} from-white via-white/80 via-40% to-transparent to-65%`}
-        />
+    <section aria-labelledby="hero-title" className="relative isolate grid bg-uda-green-deep lg:min-h-[88svh] lg:grid-cols-[1.05fr_1fr]">
+      {/* Photo */}
+      <div className="relative h-[52svh] min-h-[20rem] overflow-hidden md:h-[60svh] lg:h-auto">
+        {r.kind === "photo" ? (
+          <div className="kenburns absolute inset-0" style={{ transformOrigin: objectPosition(r.photo) }}>
+            <Image
+              src={r.photo.src}
+              alt={r.photo.alt}
+              fill
+              priority
+              fetchPriority="high"
+              sizes="(min-width: 1024px) 52vw, 100vw"
+              quality={85}
+              placeholder="blur"
+              blurDataURL={r.photo.blur}
+              className="object-cover"
+              style={{ objectPosition: objectPosition(r.photo) }}
+            />
+          </div>
+        ) : (
+          <Placeholder describe={r.slot.describe} slotKey={r.slot.key} />
+        )}
+        {/* soft edge into the panel */}
+        <div aria-hidden className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-uda-green-deep/90 to-transparent lg:inset-y-0 lg:left-auto lg:right-0 lg:h-auto lg:w-24 lg:bg-gradient-to-l" />
       </div>
 
-      <div className="container-site relative pb-12 pt-2 text-center lg:py-20">
-        <div className={`lg:max-w-[34rem] ${faceLeft ? "lg:ml-auto lg:text-left" : "lg:mr-auto lg:text-right"}`}>{text}</div>
+      {/* Panel */}
+      <div className="relative flex items-center overflow-hidden text-white">
+        <Emblem size={520} tone="light" className="pointer-events-none absolute -bottom-40 -right-40 opacity-[0.06]" />
+        <div className="relative w-full px-4 py-12 md:px-10 lg:px-14 lg:py-20 xl:px-20">
+          <div className="rise flex items-center gap-4">
+            <Emblem size={64} tone="light" title="Chanzo emblem" />
+            <div>
+              <h1 id="hero-title" className="font-display text-[1.9rem] font-semibold uppercase leading-none tracking-[0.14em] !text-white md:text-[2.2rem]">
+                {candidate.first} {candidate.last}
+              </h1>
+              <p className="mt-2 text-[12px] font-semibold uppercase tracking-[0.18em] text-uda-yellow">{t.hero.kicker}</p>
+            </div>
+          </div>
+
+          <p lang="sw" className="mt-10 font-display text-[2.6rem] font-semibold leading-[1] tracking-[-0.01em] sm:text-[3.6rem] lg:text-[3.5rem] xl:text-[4.2rem]">
+            <span className="block whitespace-nowrap text-white">{slogans.main.line1}</span>
+            <span className="block whitespace-nowrap text-uda-yellow">{slogans.main.line2}</span>
+          </p>
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/90">
+            “{slogans.main.gloss}” {slogans.story}
+          </p>
+
+          <div className="rise rise-d2 mt-9 flex flex-col gap-3 sm:flex-row">
+            <Link prefetch={false} href={`/${locale}/get-involved#pledge`} className="btn btn-yellow px-7 text-base">{t.hero.pledge}</Link>
+            <Link prefetch={false} href={`/${locale}/record`} className="btn btn-outline-light px-7 text-base">{t.hero.record}</Link>
+          </div>
+          <p className="mt-8 text-[13px] font-semibold tracking-[0.08em] text-white/80">
+            {slogans.hashtags.join("  ·  ")}
+          </p>
+        </div>
       </div>
     </section>
   );

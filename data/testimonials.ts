@@ -22,6 +22,6 @@ export const testimonials: Testimonial[] = [
   },
   {
     name: "Chelangat", role: "Young entrepreneur", ward: "Mogogosiek", subCounty: "Konoin", demo: true,
-    quote: "We want jobs and markets for young people. Isaac Ruto has the experience to deliver them.",
+    quote: "We want jobs and markets for young people. Isaac Rutto has the experience to deliver them.",
   },
 ];

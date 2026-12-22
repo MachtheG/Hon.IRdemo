@@ -6,7 +6,7 @@ import { resolveSlot, objectPosition } from "@/lib/photos";
 import { PageHero } from "@/components/ui/PageHero";
 import { GalleryGrid, type GalleryItem } from "@/components/gallery/GalleryGrid";
 
-export const metadata: Metadata = { title: "Gallery — Isaac Ruto in the field", description: "Photos of Isaac Ruto across Bomet County." };
+export const metadata: Metadata = { title: "Gallery — Isaac Rutto in the field", description: "Photos of Isaac Rutto across Bomet County." };
 
 export default async function GalleryPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -22,7 +22,7 @@ export default async function GalleryPage({ params }: { params: Promise<{ locale
   });
   return (
     <>
-      <PageHero kicker={t.gallery.kicker} title={t.gallery.title} intro={<p>{DEMO_MODE ? "Twenty-four photo slots. Framed slots await his photos from the campaign; scenes of Bomet and the South Rift are marked “Stock”." : "Isaac Ruto across Bomet County. Scenes marked “Stock” are general views of the region."}</p>} />
+      <PageHero kicker={t.gallery.kicker} title={t.gallery.title} intro={<p>{DEMO_MODE ? "Twenty-four photo slots. Framed slots await his photos from the campaign; scenes of Bomet and the South Rift are marked “Stock”." : "Isaac Rutto across Bomet County. Scenes marked “Stock” are general views of the region."}</p>} />
       <section className="container-site py-12 md:py-16">
         <GalleryGrid items={items} labels={t.gallery} />
       </section>

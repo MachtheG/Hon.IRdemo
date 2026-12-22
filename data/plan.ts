@@ -4,8 +4,8 @@ import type { Promise2027 } from "./types";
 // Every promise below is a DEMO DRAFT. No costed figures until the campaign provides them.
 
 export const planTheme = {
-  title: "Mashinani Kwanza",
-  sub: "Finishing the work of devolution, ward by ward.",
+  title: "Kwa Kila Boma",
+  sub: "From the source, to every home — finishing the work of devolution, homestead by homestead.",
 };
 
 export const plan: Promise2027[] = [

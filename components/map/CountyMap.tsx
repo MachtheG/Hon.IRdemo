@@ -66,13 +66,13 @@ export function CountyMap({ projects, wards, wardWide, layerLabels, locale }: { 
             },
           });
           m.addLayer({ id: "ward-line", type: "line", source: "wards", paint: { "line-color": "#FFFFFF", "line-width": 1.2 } });
-          m.addLayer({ id: "sc-line", type: "line", source: "subcounties", paint: { "line-color": "#06401F", "line-width": 1.6, "line-opacity": 0.55 } });
-          m.addLayer({ id: "ward-label", type: "symbol", source: "wards", minzoom: 9.3, layout: { "text-field": ["get", "ward"], "text-size": 11, "text-font": ["Noto Sans Regular"] }, paint: { "text-color": "#06401F", "text-halo-color": "#fff", "text-halo-width": 1.2 } });
+          m.addLayer({ id: "sc-line", type: "line", source: "subcounties", paint: { "line-color": "#0B4F2E", "line-width": 1.6, "line-opacity": 0.55 } });
+          m.addLayer({ id: "ward-label", type: "symbol", source: "wards", minzoom: 9.3, layout: { "text-field": ["get", "ward"], "text-size": 11, "text-font": ["Noto Sans Regular"] }, paint: { "text-color": "#0B4F2E", "text-halo-color": "#fff", "text-halo-width": 1.2 } });
           (["context", "delivered", "proposed"] as Layer[]).forEach((l) =>
             m.addLayer({
               id: `pts-${l}`, type: "circle", source: "projects", filter: ["==", ["get", "layer"], l],
               layout: { visibility: l === "context" ? "none" : "visible" },
-              paint: { "circle-radius": ["interpolate", ["linear"], ["zoom"], 8, 5, 12, 8], "circle-color": COLOR[l], "circle-stroke-width": 1.6, "circle-stroke-color": l === "proposed" ? "#06401F" : "#FFFFFF" },
+              paint: { "circle-radius": ["interpolate", ["linear"], ["zoom"], 8, 5, 12, 8], "circle-color": COLOR[l], "circle-stroke-width": 1.6, "circle-stroke-color": l === "proposed" ? "#0B4F2E" : "#FFFFFF" },
             }),
           );
 
@@ -97,8 +97,8 @@ export function CountyMap({ projects, wards, wardWide, layerLabels, locale }: { 
               new maplibregl.Popup({ offset: 12, maxWidth: "280px" })
                 .setLngLat((pts[0].geometry as GeoJSON.Point).coordinates as [number, number])
                 .setHTML(
-                  `<p style="font:600 11px/1.3 var(--font-sans);letter-spacing:.1em;text-transform:uppercase;color:${layer === "proposed" ? "#06401F" : "#0B7A3B"}">${esc(layerLabels[layer])}</p>` +
-                    `<p style="font:600 15px/1.3 var(--font-sans);color:#06401F;margin-top:4px">${esc(String(p.name))}</p>` +
+                  `<p style="font:600 11px/1.3 var(--font-sans);letter-spacing:.1em;text-transform:uppercase;color:${layer === "proposed" ? "#0B4F2E" : "#0B7A3B"}">${esc(layerLabels[layer])}</p>` +
+                    `<p style="font:600 15px/1.3 var(--font-sans);color:#0B4F2E;margin-top:4px">${esc(String(p.name))}</p>` +
                     `<p style="font:13px/1.45 var(--font-sans);color:#10241A;margin-top:4px">${esc(String(p.summary))}</p>` +
                     `<p style="font:12px/1.4 var(--font-sans);color:#4B5B52;margin-top:6px">${esc(String(p.ward))} · ${esc(String(p.year))}${p.approx ? " · <em>approximate location</em>" : ""}</p>` +
                     (p.sourceUrl ? `<p style="margin-top:6px"><a href="${esc(String(p.sourceUrl))}" target="_blank" rel="noopener" style="font:600 12px var(--font-sans);color:#0B7A3B;text-decoration:underline">Source ↗</a></p>` : ""),
@@ -155,7 +155,7 @@ export function CountyMap({ projects, wards, wardWide, layerLabels, locale }: { 
           {(Object.keys(on) as Layer[]).map((l) => (
             <label key={l} className="flex min-h-[36px] items-center gap-2.5 text-[14px] text-ink">
               <input type="checkbox" className="h-5 w-5 accent-[#0B7A3B]" checked={on[l]} onChange={(e) => setOn((s) => ({ ...s, [l]: e.target.checked }))} />
-              <span aria-hidden className="h-3 w-3 rounded-full" style={{ background: COLOR[l], boxShadow: l === "proposed" ? "inset 0 0 0 1.5px #06401F" : undefined }} />
+              <span aria-hidden className="h-3 w-3 rounded-full" style={{ background: COLOR[l], boxShadow: l === "proposed" ? "inset 0 0 0 1.5px #0B4F2E" : undefined }} />
               {layerLabels[l]}
             </label>
           ))}

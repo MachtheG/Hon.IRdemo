@@ -16,7 +16,7 @@ export function StorySplit({ locale, t }: { locale: string; t: Dict }) {
           <h2 id="story-title" className="mt-4 text-[2.1rem] leading-[1.1] md:text-[2.9rem]">{t.story.title}</h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-ink/90">
             <p>
-              Born in Tumoi, Sigor, in Chepalungu, Isaac Ruto went from Tenwek High School and the University of Nairobi to
+              Born in Tumoi, Sigor, in Chepalungu, Isaac Rutto went from Tenwek High School and the University of Nairobi to
               represent Chepalungu in Parliament, serve in the Cabinet, and — in March 2013 — become the first Governor of
               Bomet County. <SourceLink factId="born" locale={locale} className="text-uda-green" />
             </p>

@@ -7,7 +7,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SlotImage } from "@/components/ui/SlotImage";
 import { SourceLink } from "@/components/ui/SourceLink";
 
-export const metadata: Metadata = { title: "His story", description: "From Tumoi to the Governor's office: the story of Isaac Ruto, Bomet's founding Governor." };
+export const metadata: Metadata = { title: "His story", description: "From Tumoi to the Governor's office: the story of Isaac Rutto, Bomet's founding Governor." };
 
 export default async function StoryPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -20,7 +20,7 @@ export default async function StoryPage({ params }: { params: Promise<{ locale: 
       n: "I", title: "Tumoi, Sigor", years: "1959 →", slot: "story-tumoi",
       body: (
         <>
-          <p>Isaac Kiprono Ruto was born on 4 March 1959 and grew up in Tumoi, Sigor, in Chepalungu. {S("born")}</p>
+          <p>Isaac Kiprono Rutto was born on 4 March 1959 and grew up in Tumoi, Sigor, in Chepalungu. {S("born")}</p>
           <p>He studied at Tenwek High School and went on to the University of Nairobi, graduating with a BA in Economics, Sociology and Political Science. {S("education")}</p>
         </>
       ),
@@ -76,7 +76,7 @@ export default async function StoryPage({ params }: { params: Promise<{ locale: 
         <>
           <p>In March 2023 Chama Cha Mashinani, the party he founded, folded into UDA. {S("ccm-uda")}</p>
           {/* CONFIRM the campaign wants the Barchok endorsement featured */}
-          {show("barchok") && <p>Bomet’s current Governor, Hillary Barchok, has publicly said he backs Isaac Ruto for governor in 2027. {S("barchok")}</p>}
+          {show("barchok") && <p>Bomet’s current Governor, Hillary Barchok, has publicly said he backs Isaac Rutto for governor in 2027. {S("barchok")}</p>}
           {show("tea") && <p>{factById("tea").claim} {S("tea")}</p>}
           <p className="font-display text-2xl text-uda-green-deep">“{slogans.main.en}” — {slogans.main.gloss}</p>
         </>

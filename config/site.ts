@@ -19,8 +19,8 @@ export const SHOW_JSC_EMBLEM = true;
 /** "serving" while he is a sitting JSC member; switch to "former" if he steps down. */
 export const JSC_STATUS: "serving" | "former" = "serving";
 
-/** The JSC spells it "Rutto". The campaign uses "Ruto". */
-export const NAME_SPELLING: "Ruto" | "Rutto" = "Ruto";
+/** Official spelling (matches the JSC): "Rutto". */
+export const NAME_SPELLING: "Ruto" | "Rutto" = "Rutto";
 
 export const candidate = {
   first: "Isaac",
@@ -41,10 +41,14 @@ export const candidate = {
   partyUrl: "https://uda.ke",
 };
 
-/** Demo slogans; swap freely. */
+/** Brand kit "Chanzo" (draft v2). Kiswahili first. */
 export const slogans = {
-  main: { en: "Tulianza Pamoja. Tumalize Kazi.", gloss: "We started together. Let's finish the job." },
-  theme: { en: "Mashinani Kwanza", gloss: "The grassroots first" },
+  main: { en: "Kutoka Chanzo. Kwa Kila Boma.", line1: "Kutoka Chanzo.", line2: "Kwa Kila Boma.", gloss: "From the source, to every home." },
+  theme: { en: "Chanzo", gloss: "The source" },
+  rally: { call: "Bomet, chanzo chetu!", response: "Kila boma!" },
+  hashtags: ["#KilaBoma", "#ChanzoBomet"],
+  story:
+    "Bomet is where the Mara begins. Isaac Rutto is where the county began. The next five years carry that start to every homestead.",
   hero: {
     en: "Bomet's founding Governor. Ready to finish the job.",
     sw: "Gavana mwanzilishi wa Bomet. Tayari kumaliza kazi.",

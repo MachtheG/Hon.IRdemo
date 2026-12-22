@@ -385,7 +385,7 @@ export const facts: Fact[] = [
   },
   {
     id: "barchok",
-    claim: "Governor Hillary Barchok has publicly said he backs Isaac Ruto for governor in 2027.",
+    claim: "Governor Hillary Barchok has publicly said he backs Isaac Rutto for governor in 2027.",
     pillar: "Background",
     sourceTitle: "Nation — The unlikely alliance between Governor Barchok and his predecessor Ruto",
     sourceUrl:

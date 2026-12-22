@@ -4,7 +4,7 @@ import { RETENTION_UNTIL, candidate, contact } from "@/config/site";
 import { getDict } from "@/lib/i18n";
 import { PageHero } from "@/components/ui/PageHero";
 
-export const metadata: Metadata = { title: "Privacy notice", description: "How the Isaac Ruto 2027 campaign handles your personal data under the Kenya Data Protection Act, 2019." };
+export const metadata: Metadata = { title: "Privacy notice", description: "How the Isaac Rutto 2027 campaign handles your personal data under the Kenya Data Protection Act, 2019." };
 
 const BUILD_DATE = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Nairobi" });
 

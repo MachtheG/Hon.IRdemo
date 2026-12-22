@@ -39,7 +39,7 @@ export function MapTeaser({ locale, t }: { locale: string; t: Dict }) {
             ))}
             {markers.map((m) => {
               const [x, y] = project(m.lng!, m.lat!);
-              return <circle key={m.id} cx={x} cy={y} r={m.layer === "delivered" ? 5 : 4.5} fill={layerMeta[m.layer].color} stroke={m.layer === "delivered" ? "#fff" : "#06401F"} strokeWidth={1.4} />;
+              return <circle key={m.id} cx={x} cy={y} r={m.layer === "delivered" ? 5 : 4.5} fill={layerMeta[m.layer].color} stroke={m.layer === "delivered" ? "#fff" : "#0B4F2E"} strokeWidth={1.4} />;
             })}
           </svg>
           <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 px-1 text-[12px] text-muted">
