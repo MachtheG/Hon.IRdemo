@@ -4,7 +4,7 @@ const en = {
   draftBanner: "Draft for campaign review — promises and project lists await sign-off.",
   utility: { election: "Election Day · 10 August 2027", days: "days", hrs: "hrs", min: "min", sec: "sec", countdownLabel: "Time until Election Day" },
   nav: { story: "Story", record: "Record", plan: "Plan", map: "Map", gallery: "Gallery", getInvolved: "Get involved", pledge: "Pledge", menu: "Menu", close: "Close", skip: "Skip to content", forGovernor: "For Governor · Bomet", udaLink: "United Democratic Alliance (opens in a new tab)" },
-  hero: { kicker: "Gavana · Bomet 2027", pledge: "Pledge your vote", record: "See the record" },
+  hero: { kicker: "Governor · Bomet 2027", pledge: "Pledge your vote", record: "See the record" },
   trust: { title: "A record you can check" },
   story: { kicker: "His story", title: "The man who built Bomet from day one", cta: "Read his story" },
   ledger: { kicker: "Record of service", title: "What he delivered", all: "All", source: "Source", cta: "See the full record" },

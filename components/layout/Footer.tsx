@@ -20,7 +20,7 @@ export function Footer({ locale, t }: { locale: string; t: Dict }) {
             <div>
               <p className="font-display text-2xl font-semibold uppercase tracking-[0.12em]">{candidate.short}</p>
               <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-uda-yellow">
-                Gavana · Bomet 2027 · {t.footer.party}
+                Governor · Bomet 2027 · {t.footer.party}
               </p>
             </div>
           </div>

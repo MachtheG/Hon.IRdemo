@@ -98,7 +98,6 @@
   /* Framing system */
   .frame { position: relative; border-radius: var(--radius-frame); overflow: hidden; background: var(--color-alt); }
   .frame-feature { box-shadow: var(--shadow-long); }
-  .frame-feature::after { content: ""; position: absolute; inset: 8px; border: 1px solid var(--color-uda-yellow); border-radius: 2px; pointer-events: none; z-index: 2; }
   .caption { font-size: 13px; color: var(--color-muted); margin-top: .6rem; line-height: 1.4; }
 
   .pill { display: inline-flex; align-items: center; min-height: 36px; padding: 0.35rem 0.9rem; border-radius: 999px; border: 1px solid var(--color-rule); font-size: 0.85rem; font-weight: 500; color: var(--color-ink); background: #fff; transition: all .2s; }

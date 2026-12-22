@@ -5,6 +5,7 @@ import type { Dict } from "@/lib/i18n";
 import { resolveSlot, objectPosition } from "@/lib/photos";
 import { Placeholder } from "@/components/ui/Placeholder";
 import { Emblem } from "@/components/ui/Emblem";
+import { Corners } from "@/components/ui/Corners";
 
 /** Brand-kit "Chanzo" hero: his photo beside a Mau Forest panel carrying the
  *  two-tone slogan. Nothing is ever laid over his face. */
@@ -33,12 +34,11 @@ export function Hero({ locale, t }: { locale: string; t: Dict }) {
         ) : (
           <Placeholder describe={r.slot.describe} slotKey={r.slot.key} />
         )}
-        {/* soft edge into the panel */}
-        <div aria-hidden className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-uda-green-deep/90 to-transparent lg:inset-y-0 lg:left-auto lg:right-0 lg:h-auto lg:w-24 lg:bg-gradient-to-l" />
       </div>
 
       {/* Panel */}
       <div className="relative flex items-center overflow-hidden text-white">
+        <Corners size={22} inset={14} />
         <Emblem size={520} tone="light" className="pointer-events-none absolute -bottom-40 -right-40 opacity-[0.06]" />
         <div className="relative w-full px-4 py-12 md:px-10 lg:px-14 lg:py-20 xl:px-20">
           <div className="rise flex items-center gap-4">

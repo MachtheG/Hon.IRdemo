@@ -54,8 +54,8 @@ With `DEMO_MODE = false`, the build **fails** while any `demo: true` or `sourceU
 | [data/plan.ts:48](data/plan.ts#L48) | n: "04", id: "children-youth", draft: true, // DRAFT — awaiting candidate sign-off |
 | [data/plan.ts:60](data/plan.ts#L60) | n: "05", id: "roads-markets-jobs", draft: true, // DRAFT — awaiting candidate sign-off |
 | [app/[locale]/plan/page.tsx:35](app/[locale]/plan/page.tsx#L35) | {/* DRAFT — awaiting candidate sign-off */} |
-| [components/home/Chanzo.tsx:5](components/home/Chanzo.tsx#L5) | // DRAFT — awaiting candidate sign-off: confirm the four pillars with the candidate. |
-| [components/home/PlanCards.tsx:21](components/home/PlanCards.tsx#L21) | {/* DRAFT — awaiting candidate sign-off */} |
+| [components/home/Chanzo.tsx:6](components/home/Chanzo.tsx#L6) | // DRAFT — awaiting candidate sign-off: confirm the four pillars with the candidate. |
+| [components/home/PlanCards.tsx:22](components/home/PlanCards.tsx#L22) | {/* DRAFT — awaiting candidate sign-off */} |
 
 ## demo: true (33)
 

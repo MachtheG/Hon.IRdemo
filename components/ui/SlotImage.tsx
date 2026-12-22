@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { resolveSlot, objectPosition } from "@/lib/photos";
 import { Placeholder } from "./Placeholder";
+import { Corners } from "./Corners";
 
 interface Props {
   slot: string;
@@ -26,6 +27,7 @@ export function SlotImage({ slot, sizes, aspect = "", className = "", imgClassNa
       <figure className="m-0">
         <div className={frameCls}>
           <Placeholder describe={r.slot.describe} slotKey={r.slot.key} compact={compactPlaceholder} />
+          {fr === "feature" && <Corners />}
         </div>
       </figure>
     );
@@ -45,6 +47,7 @@ export function SlotImage({ slot, sizes, aspect = "", className = "", imgClassNa
           className={`object-cover ${imgClassName}`}
           style={{ objectPosition: objectPosition(p) }}
         />
+        {fr === "feature" && <Corners />}
         {p.kind === "stock" && (
           <span className="absolute bottom-3 right-3 z-[3] rounded-[2px] bg-black/60 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-white">
             Stock

@@ -40,7 +40,7 @@ export default async function OG() {
         <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", padding: "0 64px", color: "#fff" }}>
           <div style={{ display: "flex", alignItems: "center", fontSize: 20, letterSpacing: 3, color: "#FFC20E", textTransform: "uppercase" }}>
             <div style={{ width: 44, height: 3, background: "#FFC20E", marginRight: 16 }} />
-            {"Gavana · Bomet 2027"}
+            {"Governor · Bomet 2027"}
           </div>
           <div style={{ fontFamily: "Cormorant", fontSize: 54, lineHeight: 1, marginTop: 22, letterSpacing: 8 }}>{`${candidate.first.toUpperCase()} ${candidate.last.toUpperCase()}`}</div>
           <div style={{ fontFamily: "Cormorant", fontSize: 80, lineHeight: 1, marginTop: 30, color: "#fff" }}>{slogans.main.line1}</div>

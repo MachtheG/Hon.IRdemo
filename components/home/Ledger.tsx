@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ledger } from "@/data/record";
 import type { Dict } from "@/lib/i18n";
+import { Corners } from "@/components/ui/Corners";
 import { SlotImage } from "@/components/ui/SlotImage";
 import { SourceLink } from "@/components/ui/SourceLink";
 import { SectionHead } from "@/components/ui/Section";
@@ -12,8 +13,9 @@ export function Ledger({ locale, t }: { locale: string; t: Dict }) {
   const items = ledger.map((c) => ({
     pillar: c.pillar,
     node: (
-      <article className="group flex h-full flex-col overflow-hidden rounded-[4px] border border-rule bg-white transition-shadow duration-300 hover:shadow-[var(--shadow-long)]">
+      <article className="group relative flex h-full flex-col overflow-hidden rounded-[4px] border border-rule bg-white transition-shadow duration-300 hover:shadow-[var(--shadow-long)]">
         <SlotImage slot={c.slot} aspect="aspect-[3/2]" sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" caption={false} framing="plain" className="!rounded-none" compactPlaceholder />
+        <Corners size={12} inset={6} color="#0B7A3B" weight={1.5} />
         <div className="flex flex-1 flex-col p-6">
           <p className="flex items-center justify-between text-[12px] font-semibold uppercase tracking-[0.12em] text-uda-green">
             <span>{c.pillar}</span>

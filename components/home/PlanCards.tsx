@@ -2,6 +2,7 @@ import Link from "next/link";
 import { plan } from "@/data/plan";
 import type { Dict } from "@/lib/i18n";
 import { SectionHead } from "@/components/ui/Section";
+import { Corners } from "@/components/ui/Corners";
 import { SlotImage } from "@/components/ui/SlotImage";
 
 export function PlanCards({ locale, t }: { locale: string; t: Dict }) {
@@ -22,7 +23,8 @@ export function PlanCards({ locale, t }: { locale: string; t: Dict }) {
           <ol className="grid gap-4 sm:grid-cols-2">
             {plan.map((p, i) => (
               <li key={p.id} className={`reveal reveal-d${i % 3} ${i === 4 ? "sm:col-span-2" : ""}`}>
-                <Link prefetch={false} href={`/${locale}/plan#${p.id}`} className="group flex h-full flex-col rounded-[4px] border border-rule bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-uda-green/40 hover:shadow-[var(--shadow-long)]">
+                <Link prefetch={false} href={`/${locale}/plan#${p.id}`} className="group relative flex h-full flex-col rounded-[4px] border border-rule bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-uda-green/40 hover:shadow-[var(--shadow-long)]">
+                  <Corners size={12} inset={6} color="#0B7A3B" weight={1.5} />
                   <span className="flex items-start justify-between">
                     <span className="font-display text-5xl font-semibold leading-none text-uda-green-deep">
                       {p.n}

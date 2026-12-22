@@ -1,4 +1,5 @@
 import { slogans } from "@/config/site";
+import { Corners } from "@/components/ui/Corners";
 import { Emblem } from "@/components/ui/Emblem";
 
 // Brand kit "Chanzo" — 01 · The idea + the four pillars.
@@ -67,7 +68,8 @@ export function Chanzo({ draftLabel }: { draftLabel: string }) {
         <div className="reveal reveal-d1">
           <ul className="grid grid-cols-2 gap-4">
             {pillars.map((p) => (
-              <li key={p.key} className="rounded-[4px] border border-rule bg-white p-6">
+              <li key={p.key} className="relative rounded-[4px] border border-rule bg-white p-6">
+                <Corners size={12} inset={6} color="#0B7A3B" weight={1.5} />
                 <svg aria-hidden viewBox="0 0 24 24" className="h-8 w-8" fill="none" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                   {icon[p.key]}
                 </svg>

@@ -7,7 +7,7 @@ const sw: Dict = {
   draftBanner: "Rasimu kwa ukaguzi wa kampeni — ahadi na orodha za miradi zinasubiri kuidhinishwa.",
   utility: { election: "Siku ya Uchaguzi · 10 Agosti 2027", days: "siku", hrs: "saa", min: "dak", sec: "sek", countdownLabel: "Muda uliobaki hadi Siku ya Uchaguzi" },
   nav: { story: "Historia", record: "Rekodi", plan: "Mpango", map: "Ramani", gallery: "Picha", getInvolved: "Jiunge nasi", pledge: "Ahidi kura", menu: "Menyu", close: "Funga", skip: "Ruka hadi maudhui", forGovernor: "Kwa Ugavana · Bomet", udaLink: "United Democratic Alliance (inafunguka kwenye kichupo kipya)" },
-  hero: { kicker: "Gavana · Bomet 2027", pledge: "Ahidi kura yako", record: "Tazama rekodi" },
+  hero: { kicker: "Governor · Bomet 2027", pledge: "Ahidi kura yako", record: "Tazama rekodi" },
   trust: { title: "Rekodi unayoweza kuthibitisha" },
   story: { kicker: "Historia yake", title: "Aliyejenga Bomet tangu siku ya kwanza", cta: "Soma historia yake" },
   ledger: { kicker: "Rekodi ya huduma", title: "Aliyoyatimiza", all: "Zote", source: "Chanzo", cta: "Tazama rekodi kamili" },

@@ -3,6 +3,7 @@ import { JSC_STATUS } from "@/config/site";
 import { factById, jscStats } from "@/data/record";
 import type { Dict } from "@/lib/i18n";
 import { JscEmblem } from "@/components/ui/Brand";
+import { Corners } from "@/components/ui/Corners";
 import { SlotImage } from "@/components/ui/SlotImage";
 import { SourceLink } from "@/components/ui/SourceLink";
 
@@ -63,7 +64,8 @@ export function JscSection({ locale, t, id = "jsc", headingLevel = 2 }: { locale
         </div>
 
         {/* Milestones */}
-        <div className="mt-16 rounded-[4px] border border-rule bg-alt p-6 md:p-10">
+        <div className="relative mt-16 rounded-[4px] border border-rule bg-alt p-6 md:p-10">
+          <Corners color="#0B7A3B" weight={1.5} />
           <p className="max-w-3xl text-[15px] text-muted">{serving ? t.jsc.milestonesNote : t.jsc.milestonesNoteFormer}</p>
           <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
             {jscStats.map((s, i) => (

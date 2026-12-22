@@ -40,12 +40,12 @@ export function Header({ locale, t }: { locale: string; t: Dict }) {
           <div className="container-site flex h-[72px] items-center justify-between gap-4">
             <div className="flex min-w-0 items-center gap-3">
               <Link prefetch={false} href={L("")} className="flex min-w-0 items-center gap-3" aria-label={`${candidate.short} — home`}>
-                <Emblem size={46} />
+                <Emblem size={40} className="sm:h-[46px] sm:w-[46px]" />
                 <span className="flex min-w-0 flex-col leading-none">
-                  <span className="whitespace-nowrap font-display text-[21px] font-semibold uppercase tracking-[0.12em] text-uda-green-deep sm:text-[23px]">
+                  <span className="whitespace-nowrap font-display text-[18px] font-semibold uppercase tracking-[0.08em] text-uda-green-deep sm:text-[23px] sm:tracking-[0.12em]">
                     {candidate.first} {candidate.last}
                   </span>
-                  <span className="mt-1 whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.16em] text-uda-green sm:text-[10.5px]">Gavana · Bomet 2027</span>
+                  <span className="mt-1 whitespace-nowrap text-[9.5px] font-semibold uppercase tracking-[0.1em] text-uda-green sm:text-[10.5px] sm:tracking-[0.16em]">Governor · Bomet 2027</span>
                 </span>
               </Link>
               <span aria-hidden className="mx-1 h-9 w-px flex-none bg-rule" />
